@@ -1,19 +1,19 @@
 ---
 permalink: /checkin/
-form_url: https://form.fillout.com/t/onruLXkPv6us
+target: https://form.fillout.com/t/onruLXkPv6us
 ---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="robots" content="noindex">
-  <title>Check In</title>
+  <title>OpenOakland Event Check In</title>
   <script>
     // Forward to the Fillout form, keeping any query parameters from the short link.
-    window.location.replace("{{ page.form_url }}" + window.location.search + window.location.hash);
+    window.location.replace("{{ page.target }}" + window.location.search + window.location.hash);
   </script>
 </head>
 <body>
-  <p>Taking you to the <a href="{{ page.form_url }}">Check In form</a>...</p>
+  <p>Taking you to the <a href="{{ page.target }}">OpenOakland Event Check In</a>...</p>
 </body>
 </html>
