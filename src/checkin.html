@@ -1,5 +1,6 @@
 ---
 permalink: /checkin/
+form_url: https://form.fillout.com/t/onruLXkPv6us
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -9,10 +10,10 @@ permalink: /checkin/
   <title>Check In</title>
   <script>
     // Forward to the Fillout form, keeping any query parameters from the short link.
-    window.location.replace("https://form.fillout.com/t/onruLXkPv6us" + window.location.search + window.location.hash);
+    window.location.replace("{{ page.form_url }}" + window.location.search + window.location.hash);
   </script>
 </head>
 <body>
-  <p>Taking you to the <a href="https://form.fillout.com/t/onruLXkPv6us">Check In form</a>...</p>
+  <p>Taking you to the <a href="{{ page.form_url }}">Check In form</a>...</p>
 </body>
 </html>
